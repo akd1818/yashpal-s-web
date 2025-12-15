@@ -1,0 +1,124 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+#mainbody {
+
+    background-color: rgb(226, 140, 154);
+    min-height: 80vh;
+
+}
+
+#mainhead {
+    background-color: rgb(7, 132, 249);
+    padding: 20px;
+    text-align: center;
+    height: 110px;
+
+}
+
+#mainhead h1 {
+    color: rgb(132, 4, 134);
+    font-size: 32px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#mainhead button {
+    padding: 4px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 6px;
+    margin-left: 300px;
+    margin-top: 10px;
+    background-color: rgb(203, 95, 113);
+}
+
+#mainhead button:hover {
+    background-color: rgb(255, 121, 121);
+    color: white;
+}
+
+#maincontent {
+    padding: 30px;
+    color: blue;
+
+}
+
+.samesec {
+    margin: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: rgb(182, 148, 212);
+}
+
+#liste {
+    list-style-type: square;
+    margin-left: 20px;
+    color: darkblue;
+
+}
+
+#mainfoot {
+    background-color: rgb(7, 132, 249);
+    text-align: center;
+    padding: 10px;
+    color: white;
+    margin-top: 200px;
+}
+
+.animation:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+.details {
+    padding: 20px;
+    width: 500px;
+    height: auto;
+}
+
+.skillshobbys {
+    width: 300px;
+    height: auto;
+    padding: 20px;
+}
+
+
+
+
+.size {
+    font-size: 10px;
+    display: inline-block;
+}
+
+
+#rohit{
+    border: 2px solid black;
+    border-radius: 55px;
+    background-color: rgb(182, 148, 212);
+    width: 100px;
+    height: auto;
+    
+}
+.probutton{
+    border: 2px solid blue;
+    padding: 2px;
+    border-radius: 9px;
+    background-color: blueviolet;
+    
+}
+.sec{
+    margin: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: rgb(182, 148, 212); 
+}
+.pro{
+    padding: 10px;
+    width: 10vw;
+    height: 15vh;
+}
